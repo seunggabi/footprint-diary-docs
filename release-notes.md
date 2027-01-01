@@ -7,6 +7,54 @@ title: Release Notes
 
 ---
 
+## Version 2.0.0
+
+```
+<ko-KR>
+✨ 새로운 기능
+- 🔔 일기 작성 알림 추가
+- ✏️ 알림 문구 직접 설정 및 반복 알림
+- 🔋 알림을 위한 배터리 설정 안내
+- ℹ️ 설정 화면에 앱 버전 표시
+- 🛠️ 설정한 시간에 알림이 오지 않던 문제 수정
+</ko-KR>
+```
+
+```
+<en-US>
+✨ New Features
+- 🔔 Reminders to write your diary
+- ✏️ Custom reminder text and repeat reminders
+- 🔋 Battery settings for reminders
+- ℹ️ App version shown in settings
+- 🛠️ Fixed reminders not using the time you set
+</en-US>
+```
+
+```
+<zh-CN>
+✨ 新功能
+- 🔔 新增写日记提醒
+- ✏️ 自定义提醒文字和重复提醒
+- 🔋 提醒相关的电池设置
+- ℹ️ 在设置页面显示应用版本
+- 🛠️ 修复提醒未按设定时间生效的问题
+</zh-CN>
+```
+
+```
+<ja-JP>
+✨ 新機能
+- 🔔 日記を書くためのリマインダーを追加
+- ✏️ 通知文のカスタマイズと繰り返し通知
+- 🔋 通知のためのバッテリー設定
+- ℹ️ 設定画面にアプリのバージョンを表示
+- 🛠️ 設定した時刻が通知に反映されない問題を修正
+</ja-JP>
+```
+
+---
+
 ## Version 1.1.0
 
 ```
